@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071426">
+<meta name="description" content="Engineering portfolio of Sahal Naushad — Electronics, industrial automation, PLC, SCADA, instrumentation and embedded systems projects.">
+<title>Sahal Naushad | Engineering Portfolio</title>
+<style>
+:root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--blue:#2f8cff;--cyan:#57d5ff;--text:#eaf3ff;--muted:#a9bbcf;--line:rgba(155,190,225,.18);--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 82% 5%,rgba(47,140,255,.17),transparent 28rem),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(7,20,38,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.12em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+.hero{padding:92px 0 72px;min-height:580px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:48px}
+.kicker{color:var(--cyan);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.76rem}
+h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.98;letter-spacing:-.065em;margin:16px 0 20px}h1 span{color:var(--cyan)}.lead{font-size:1.12rem;color:#c5d5e7;max-width:690px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:12px 18px;border-radius:10px;border:1px solid var(--blue);background:var(--blue);color:white;font-weight:700}.btn.secondary{background:transparent;border-color:var(--line);color:var(--text)}
+.hero-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(16,41,68,.9),rgba(8,23,42,.8));padding:28px;border-radius:20px;box-shadow:0 25px 80px rgba(0,0,0,.25)}
+.orbit{height:210px;border-radius:16px;background:radial-gradient(circle at center,rgba(87,213,255,.16),transparent 45%),linear-gradient(135deg,#0d2038,#071426);display:grid;place-items:center;margin-bottom:22px;position:relative;overflow:hidden}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(87,213,255,.35);border-radius:50%;width:175px;height:175px;transform:rotateX(65deg)}.orbit:after{width:240px;height:240px;transform:rotateX(65deg) rotateZ(35deg)}
+.chip{z-index:1;border:1px solid var(--cyan);padding:18px 22px;border-radius:12px;color:var(--cyan);font-weight:800;letter-spacing:.15em;background:#0b2036}
+.hero-card strong{font-size:1.2rem}.hero-card p{color:var(--muted);margin:.35rem 0}
+section{padding:68px 0;border-top:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.eyebrow{color:var(--cyan);font-size:.75rem;font-weight:800;letter-spacing:.16em}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 0;letter-spacing:-.04em}h3{margin:0 0 8px;font-size:1.15rem}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,rgba(13,32,56,.96),rgba(10,27,47,.9));border:1px solid var(--line);border-radius:16px;padding:24px}.card p{color:#bfd0e2;margin:.4rem 0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tag{font-size:.78rem;color:#cbe7ff;border:1px solid rgba(87,213,255,.25);background:rgba(47,140,255,.08);padding:5px 9px;border-radius:999px}
+.skillgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.skill{padding:20px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}.skill ul,.card ul{padding-left:19px;color:#bfd0e2;margin-bottom:0}.project{position:relative;overflow:hidden}.project:before{content:"";position:absolute;right:-50px;top:-70px;width:180px;height:180px;border-radius:50%;background:rgba(47,140,255,.09)}.project>*{position:relative}.num{font-size:.75rem;letter-spacing:.14em;color:var(--cyan);font-weight:800}.project-meta{font-size:.82rem;color:var(--muted);margin-bottom:10px}
+.timeline{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}.timeline:last-child{border:0}.year{color:var(--cyan);font-weight:700}
+.contactbox{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:linear-gradient(120deg,#102d4c,#0b1d33);border:1px solid rgba(87,213,255,.24);padding:30px;border-radius:18px}
+footer{padding:30px 0;color:#8398af;font-size:.82rem;border-top:1px solid var(--line)}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:64px 0}.navlinks{display:none}.grid,.skillgrid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:4px}.section-top{display:block}}
+@media print{header,.actions{display:none}.hero{min-height:0;padding:35px 0}.wrap{width:100%}body{background:#071426;-webkit-print-color-adjust:exact;print-color-adjust:exact}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">SN<span>.</span></a><div class="navlinks"><a href="#profile">Profile</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Training</a><a href="#contact">Contact</a></div><a href="#leadership">Leadership</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+<div>
+<div class="kicker">Engineering Portfolio · 2026</div>
+<h1>SAHAL<br><span>NAUSHAD.</span></h1>
+<p class="lead">Electronics &amp; Industrial Automation Engineering</p>
+<p class="muted">B.Tech Electronics and Communication Engineering graduate with practical training in PLC-based automation, SCADA/HMI, instrumentation, motor drives and embedded electronics.</p>
+<div class="actions"><a class="btn" href="#projects">Explore projects</a><a class="btn secondary" href="mailto:sahalnaushad10@gmail.com">Contact me</a></div>
+</div>
+<aside class="hero-card"><div class="orbit"><div class="chip">PLC · I/O · HMI</div></div><strong>Control systems. Embedded ideas. Practical learning.</strong><p>Focused on junior engineering opportunities in automation, electronics, instrumentation and technical support.</p><div class="tagrow"><span class="tag">PLC</span><span class="tag">SCADA/HMI</span><span class="tag">VFD</span><span class="tag">Embedded</span></div></aside>
+</section>
+
+<section id="profile">
+<div class="section-top"><div><div class="eyebrow">01 / PROFILE</div><h2>Professional profile</h2></div></div>
+<div class="card"><p>Early-career Electronics and Communication Engineering graduate with approximately six months of practical industrial automation training at SMEClabs, Kochi, and internship exposure at KELTRON, Thiruvananthapuram.</p><p>My learning has covered PLC programming, ladder logic, SCADA/HMI concepts, VFDs, servo drives, instrumentation, sensors, electrical control circuits, MCC panel wiring and troubleshooting fundamentals. My project work also includes embedded electronics and microcontroller-based applications.</p><p class="muted">I distinguish practical training and academic project work from full-time professional engineering employment. I am looking to develop further in a junior or trainee engineering role.</p></div>
+</section>
+
+<section id="skills">
+<div class="section-top"><div><div class="eyebrow">02 / CAPABILITIES</div><h2>Technical skills</h2></div></div>
+<div class="skillgrid">
+<div class="skill"><h3>PLC platforms</h3><p class="muted">Training exposure</p><ul><li>Siemens S7-1200</li><li>Allen-Bradley MicroLogix 1400</li><li>Schneider Modicon M221</li><li>ABB 07KR51</li><li>Omron CP1E</li><li>Delta DVP-20EX2</li></ul></div>
+<div class="skill"><h3>SCADA / HMI</h3><p class="muted">Software exposure</p><ul><li>WinCC, InTouch, iFIX</li><li>Citect, FactoryTalk View</li><li>Schneider Vijeo Designer</li><li>PLC–SCADA / HMI concepts</li><li>Schneider M340 / Control Expert</li><li>Honeywell Experion PKS basics</li></ul></div>
+<div class="skill"><h3>Drives &amp; motor control</h3><p class="muted">Training exposure</p><ul><li>Schneider Altivar 312 VFD</li><li>Delta ASDA-B2L servo</li><li>DOL and Star-Delta starters</li><li>MCC panel wiring</li><li>Electrical control circuits</li></ul></div>
+<div class="skill"><h3>Instrumentation</h3><ul><li>Sensors and transducers</li><li>Level, flow, temperature, pressure</li><li>Calibration concepts</li><li>HART transmitter exposure</li><li>Control valve fundamentals</li></ul></div>
+<div class="skill"><h3>Communication &amp; control</h3><ul><li>Modbus fundamentals</li><li>PLC–PLC communication concepts</li><li>PLC–HMI / SCADA links</li><li>Process sequencing and timers</li><li>Interlocks and fault logic</li></ul></div>
+<div class="skill"><h3>Tools &amp; embedded</h3><ul><li>AutoCAD 2D, Proteus</li><li>Python, MS Office</li><li>MPLAB X / XC8</li><li>NodeMCU ESP8266</li><li>Arduino</li></ul></div>
+</div>
+<p class="muted" style="font-size:.86rem;margin-top:18px">Platform list reflects training, coursework and project exposure. Depth of experience varies by platform; it does not imply professional project delivery on every system.</p>
+</section>
+
+<section id="projects">
+<div class="section-top"><div><div class="eyebrow">03 / SELECTED WORK</div><h2>Engineering projects</h2></div></div>
+<div class="grid">
+<article class="card project"><div class="num">PROJECT 01 · INDUSTRIAL AUTOMATION</div><h3>Automatic Sequential Batch Mixing System</h3><div class="project-meta">Schneider Modicon TM221CE24R / M221 PLC</div><p>PLC ladder-logic project for a two-material batch process with sequential filling in a 20:20 ratio, timed mixing and automatic discharge.</p><ul><li>Auto / Manual operating modes</li><li>Sensor feedback and sequence conditions</li><li>Timer-based mixing and discharge</li><li>Emergency-stop input and safety interlocks</li><li>Fault handling and timeout concepts</li></ul><div class="tagrow"><span class="tag">Ladder logic</span><span class="tag">Timers</span><span class="tag">Interlocks</span></div></article>
+<article class="card project"><div class="num">PROJECT 02 · EMBEDDED SYSTEMS</div><h3>Fingerprint-Based Exam Hall Attendance</h3><div class="project-meta">NodeMCU ESP8266 · Fingerprint sensor</div><p>Academic prototype concept for student fingerprint verification and attendance recording in an examination-hall context.</p><div class="tagrow"><span class="tag">ESP8266</span><span class="tag">Sensor interfacing</span><span class="tag">Embedded</span></div></article>
+<article class="card project"><div class="num">PROJECT 03 · POWER ELECTRONICS</div><h3>EV SMPS Management Module</h3><div class="project-meta">PIC18F25K40 microcontroller</div><p>Academic project focused on battery monitoring concepts and an automatic shutdown function using microcontroller-based logic.</p><div class="tagrow"><span class="tag">PIC18F</span><span class="tag">Monitoring</span><span class="tag">Power management</span></div></article>
+<article class="card project"><div class="num">PROJECT 04 · ROBOTICS</div><h3>Arduino Line-Following Robot</h3><div class="project-meta">Arduino · Sensors · Motors</div><p>Built a line-following robot using sensor input and control logic. Received first prize at a technical festival.</p><div class="tagrow"><span class="tag">Arduino</span><span class="tag">Robotics</span><span class="tag">Sensor control</span></div></article>
+</div>
+<p class="muted" style="font-size:.86rem;margin-top:18px">Projects are academic or training work, not commercial deployments or commissioned client installations.</p>
+</section>
+
+<section id="experience">
+<div class="section-top"><div><div class="eyebrow">04 / BACKGROUND</div><h2>Education &amp; training</h2></div></div>
+<div class="timeline"><div class="year">2021 — 2025</div><div><h3>B.Tech · Electronics and Communication Engineering</h3><p class="muted">Institute of Engineering &amp; Technology, University of Calicut · CGPA 6.77 / 10</p></div></div>
+<div class="timeline"><div class="year">Approx. 6 months</div><div><h3>Industrial Automation Engineer Training · SMEClabs</h3><p class="muted">Kochi · PLCs, SCADA/HMI, VFDs, servo drives, instrumentation, MCC wiring, motor control and automation project work.</p></div></div>
+<div class="timeline"><div class="year">2024</div><div><h3>Internship · KELTRON</h3><p class="muted">Thiruvananthapuram · Exposure to electronic security systems, special product groups, circuit design, industrial electronics and system integration.</p></div></div>
+<div class="timeline"><div class="year">2025</div><div><h3>One Million Prompters · Dubai Future Foundation</h3><p class="muted">Prompt Engineering for AI.</p></div></div>
+<div class="timeline"><div class="year">Jul–Aug 2025</div><div><h3>30-Day Masterclass on Prompt Engineering</h3><p class="muted">Additional learning in prompt engineering.</p></div></div>
+<div class="card" style="margin-top:22px"><h3>Peer learning</h3><p>Informally helped fellow trainees understand SCADA concepts and PLC-related doubts during automation training. This was peer assistance, not a formal trainer position.</p></div>
+</section>
+
+
+<section id="leadership">
+  <div class="section-top">
+    <div><div class="eyebrow">LEADERSHIP &amp; INITIATIVES</div><h2>Initiative beyond engineering</h2></div>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <div class="num">ENTREPRENEURSHIP</div>
+      <h3>Founder – AURQ (Youth Clothing Brand)</h3>
+      <p>Built a youth-focused apparel line, gaining hands-on experience in design, marketing, brand development and vendor coordination.</p>
+    </article>
+    <article class="card">
+      <div class="num">CONTENT CREATION</div>
+      <h3>YouTube Creator – 6K+ Subscribers</h3>
+      <p>Managed a gaming and technology channel, developing skills in content creation, communication and audience engagement.</p>
+    </article>
+    <article class="card">
+      <div class="num">COLLEGE ACTIVITIES</div>
+      <h3>Active Volunteer – College Tech Fests &amp; Technical Events</h3>
+      <p>Volunteered in college tech fests and technical events, supporting event activities and coordination.</p>
+    </article>
+    <article class="card">
+      <div class="num">EVENT LEADERSHIP</div>
+      <h3>Convenor – Sports &amp; Games Events (Techfest)</h3>
+      <p>Served as convenor for sports and games events as part of the techfest, supporting event planning, coordination and execution.</p>
+    </article>
+    <article class="card">
+      <div class="num">PEER LEARNING</div>
+      <h3>Informal PLC / SCADA Peer Support</h3>
+      <p>Helped fellow trainees understand SCADA concepts and clarify PLC-related doubts during industrial automation training. This was informal peer support rather than a formal trainer role.</p>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+<div class="section-top"><div><div class="eyebrow">05 / NEXT STEP</div><h2>Let's connect</h2></div></div>
+<div class="contactbox"><div><h3>Open to junior engineering opportunities</h3><p class="muted">Industrial automation · PLC / SCADA support · Electronics · Embedded systems · Instrumentation · Technical support</p><p><a href="mailto:sahalnaushad10@gmail.com">sahalnaushad10@gmail.com</a><br>UAE: +971 55 645 3885<br>India: +91 8891809618</p></div><a class="btn" href="mailto:sahalnaushad10@gmail.com?subject=Engineering%20Opportunity">Email me</a></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Sahal Naushad · Engineering Portfolio · Prepared for professional opportunities.</div></footer>
+</body>
+</html>
